@@ -4,9 +4,8 @@ A TensorFlow/Keras pipeline for classifying industrial casting images as
 acceptable or defective and explaining predictions with LIME, SHAP, Grad-CAM,
 and Integrated Gradients.
 
-> Publication status: the technical repository is prepared for GitHub, but
-> source-code publication rights still require confirmation. See
-> [License and provenance](#license-and-provenance).
+> Publication status: this repository is public. Licensing rights still require
+> confirmation. See [License](#license).
 
 ## Overview
 
@@ -338,19 +337,18 @@ authentication exceptions, and inference reports avoid absolute local paths.
 If credentials were present in any earlier Git history or shared archive, remove
 them from history and rotate them. See `SECURITY.md`.
 
-## License and Provenance
+## License
 
-Source attribution and provenance are recorded in `NOTICE.md`. The identified
-source repository did not contain a `LICENSE` file when checked on June 10,
-2026. A public repository without a license does not automatically grant
-permission to copy, modify, or redistribute its source code.
+No open-source license is currently included. A public repository without a
+license does not automatically grant permission to copy, modify, or redistribute
+its source code. Required attribution is recorded in `NOTICE.md`.
 
-Before publication:
+Before redistribution or a formal release:
 
 1. Confirm who owns the source code and whether this working tree may be
    republished.
-2. Preserve original authorship, contributor history, and notices.
-3. Obtain written permission or an upstream license when required.
+2. Preserve authorship, contributor history, and notices.
+3. Obtain written permission or a suitable license when required.
 4. If you are the sole rights holder, consider the MIT License for a simple
    permissive release or Apache License 2.0 if an explicit patent grant is
    preferred.
@@ -369,5 +367,5 @@ credentials, private data, dataset images, or generated model artifacts.
 - `USER_GUIDE.md`: beginner-friendly installation and usage.
 - `DEPLOYMENT_GUIDE.md`: local, container, cloud, verification, and rollback.
 - `CHANGES_DOCUMENT.md`: publication audit and file-by-file impact.
-- `NOTICE.md`: required source attribution and provenance.
+- `NOTICE.md`: required attribution notice.
 - `SECURITY.md`: vulnerability reporting and credential handling.

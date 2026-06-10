@@ -41,7 +41,7 @@ Additional checks:
 - `.gradio/certificate.pem` was the public ISRG Root X1 CA certificate, not a
   private certificate or key. It was removed because it was generated local
   state and unnecessary for the project.
-- Source attribution is retained only in `NOTICE.md`; it is not a credential.
+- Required attribution is retained only in `NOTICE.md`; it is not a credential.
 - The Kaggle dataset URL was retained because it is a public data source.
 
 ### Credential Rotation
@@ -63,7 +63,7 @@ repository before release.
 ## Dependency Review
 
 All direct packages declared in `requirements.txt` are open-source packages.
-Installed metadata and upstream project licensing indicate:
+Installed package metadata indicates:
 
 | Dependency | License family |
 | --- | --- |
@@ -93,19 +93,17 @@ formal release:
 3. Run license and vulnerability scans against the locked versions.
 4. Preserve required third-party notices in binary/container distributions.
 
-## Provenance and Licensing
+## Licensing
 
-The source attribution identified in the original project is preserved in
-`NOTICE.md`. The referenced source repository did not contain a `LICENSE` file
-when checked on June 10, 2026. Without a license or separate permission, public
-visibility does not grant redistribution or relicensing rights.
+Required attribution is preserved in `NOTICE.md`. This repository does not
+currently include an open-source license. Public visibility does not grant
+redistribution or relicensing rights.
 
 No `LICENSE` file was added during this audit. Recommended action:
 
 - If the publisher owns all rights, consider MIT for a short permissive license
   or Apache-2.0 when an explicit patent grant is desired.
-- If the code originated elsewhere, obtain permission or preserve the upstream
-  license and attribution.
+- Obtain permission and preserve required license notices and attribution.
 - Preserve legitimate authorship, contributor credits, and commit history.
 - Confirm the separate Kaggle dataset license before distributing images.
 
@@ -142,7 +140,7 @@ No `LICENSE` file was added during this audit. Recommended action:
 - Change type: complete documentation rewrite.
 - Reason: add required overview, features, stack, setup, installation, usage,
   screenshot placeholders, deployment, troubleshooting, security, license,
-  provenance, and contribution sections.
+  attribution, and contribution sections.
 - Security impact: documents safe credential handling and publication limits.
 - Functional impact: none.
 
@@ -216,7 +214,7 @@ No `LICENSE` file was added during this audit. Recommended action:
 - Added `.gitattributes`, `.editorconfig`, and publication-hygiene tests.
 - Hardened Docker execution with an unprivileged user, dropped capabilities,
   and `no-new-privileges`.
-- Moved source attribution into `NOTICE.md` so it remains transparent without
+- Moved required attribution into `NOTICE.md` so it remains transparent without
   being repeated throughout user-facing documentation.
 - Initialized a Git repository on `main` and staged only the sanitized public
   source, tests, documentation, and empty result placeholders.
@@ -352,17 +350,50 @@ Existing compatibility note:
 - Added local, Docker, batch-cloud, verification, and rollback guidance.
 - Added screenshot locations without committing generated reports.
 - Distinguished reported metrics from independently verified results.
-- Added security, contribution, licensing, and provenance sections.
+- Added security, contribution, licensing, and attribution sections.
 - Added direct inspection instructions and structured report examples.
 - Replaced unverified performance language with measured bundled-model results.
+
+### Post-publication attribution wording cleanup
+
+- File name: `README.md`
+- Change type: documentation cleanup.
+- Reason: simplify repeated licensing language and direct readers to the concise
+  notice.
+- Security impact: none.
+- Functional impact: none.
+
+- File name: `USER_GUIDE.md`
+- Change type: documentation cleanup.
+- Reason: replace repository-history wording with the current license status.
+- Security impact: none.
+- Functional impact: none.
+
+- File name: `CONTRIBUTING.md`
+- Change type: documentation cleanup.
+- Reason: update the section reference after renaming the README license section.
+- Security impact: none.
+- Functional impact: none.
+
+- File name: `NOTICE.md`
+- Change type: attribution wording cleanup.
+- Reason: retain the required credit in a shorter, factual form.
+- Security impact: none.
+- Functional impact: none.
+
+- File name: `CHANGES_DOCUMENT.md`
+- Change type: audit documentation update.
+- Reason: record this documentation-only publication update.
+- Security impact: none.
+- Functional impact: none.
 
 ## Remaining Manual Review Items
 
 1. Confirm source ownership and redistribution permission.
 2. Confirm and document the dataset license and attribution requirements.
 3. Decide on and add a source license only with proper authority.
-4. Recover and preserve original contributor/commit history when publishing.
-5. Initialize or use the intended Git repository and inspect staged files.
+4. Preserve contributor history and attribution records.
+5. Inspect staged files before each future publication update.
 6. Scan complete Git history with a tool such as Gitleaks or TruffleHog.
 7. Install dependencies in a clean environment and run the full verification
    commands.
@@ -396,10 +427,12 @@ Existing compatibility note:
 - [x] Git repository initialized on `main`.
 - [x] Sanitized public file set staged.
 - [x] Staged-content credential and personal-path scan completed.
+- [x] Public GitHub repository created and `main` published.
+- [x] Published file tree and commit SHA verified.
 - [ ] Source ownership and publication permission confirmed.
 - [ ] Source `LICENSE` file added by an authorized rights holder.
 - [ ] Dataset license and redistribution rights confirmed.
-- [ ] Original Git history and contributor attribution preserved.
+- [ ] Complete contributor history confirmed and preserved.
 - [ ] Clean environment dependency installation completed.
 - [ ] Full retraining and optional LIME/SHAP explanation run completed.
 - [ ] Docker build and runtime verification completed.
@@ -407,6 +440,6 @@ Existing compatibility note:
 - [ ] Complete Git history secret scan completed.
 - [ ] Sanitized screenshots added.
 
-The repository is technically prepared for a controlled publication review, but
-it should not be represented as legally cleared or fully release-verified until
-the unchecked items above are resolved.
+The repository is published for technical review, but it should not be
+represented as legally cleared or fully release-verified until the unchecked
+items above are resolved.

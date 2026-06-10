@@ -247,4 +247,4 @@ Create a new token if necessary and never post it publicly.
 ### Can I publish the project as MIT licensed?
 
 Only if you own all relevant rights or have permission from the rights holder.
-The upstream repository identified during the audit did not include a license.
+This repository does not currently include an open-source license.

@@ -6,7 +6,7 @@ Thank you for helping improve Explainable AI Quality Inspection.
 
 The repository's source-code license and publication rights must be confirmed by
 the copyright holder before outside contributions are accepted or redistributed.
-See the License and Provenance section in `README.md`.
+See the License section in `README.md`.
 
 ## Development Setup
 
