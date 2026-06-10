@@ -1,0 +1,21 @@
+# Core ML libraries
+tensorflow
+scikit-learn
+numpy
+pandas
+scipy
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Explainability
+lime
+shap
+
+# Data handling
+kaggle
+
+# Visualization
+matplotlib
+seaborn

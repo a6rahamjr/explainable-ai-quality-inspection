@@ -1,0 +1,25 @@
+services:
+  ai-quality-inspection:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: explainable-ai-quality-inspection
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+    environment:
+      - TF_CPP_MIN_LOG_LEVEL=2
+      - PYTHONPATH=/app
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    # For GPU support (uncomment if NVIDIA Docker is available)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    command: ["python", "main.py", "--help"]
